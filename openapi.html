@@ -1,0 +1,79 @@
+<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <title>OpenAPI Weather App</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="./css/openapi.css" rel="stylesheet">
+    </head>
+    
+    <body>
+        <nav>
+            <a href="./index.html">Home</a>
+            <a href="./openapi.html" class="top-display-nav">Historical Data</a>
+            <a href="./openapi.html" >Forecast Data</a>
+        </nav>
+
+        <h1>Open API Weather</h1>
+        <section id="Instructions">
+            <div>
+                <h3>Instructions</h3>
+                <p>
+                    The Historical
+                    Data requires desired input parameters from the user such as:
+                    Latitude, Longitude, start date, and end date. The resulting data, shown in the data section,
+                    will
+                    display the mean temperature at 2 meters elevation above ground
+                    on each date from <strong>Start Date</strong> to <strong>End Date</strong>.
+                </p>
+            </div>
+        </section>
+
+
+        <div class="radiobutton-div" style="display: none;">
+                    <button class="historical_button">Historical Data</button>
+                    <div class="historical-div">
+                        <label for="historical_radio">Historical Data</label>
+                        <input type="radio" id="historical_radio" name="radio" checked disabled>
+                    </div>
+                    <button class="forecast_button">Forecast Data</button>
+                    <div class="forecast-div">
+                        <label for="forecast_radio">Forecast Data</label>
+                        <input type="radio" id="forecast_radio" name="radio" disabled>
+                    </div>
+        </div>
+
+        <div class="entire_historical_div">
+            
+            <form class="lat_long_form">
+                <fieldset>
+                    <legend>Latitude / Longitude</legend>
+                    <label for="lat">Latitude:</label>
+                    <input type="tel" id="lat" name="lat" required>
+            
+                    <label for="long">Longitude:</label>
+                    <input type="tel" id="long" name="long" required>
+                    <label for="start-date">Start Date: </label>
+                    <input type="date" id="start-date" name="start-date" required>
+                    <label for="end-date">End Date: </label>
+                    <input type="date" id="end-date" name="end-date" required>
+                    <button type="submit" id="submit-btn">Submit</button>
+                </fieldset>
+            </form>
+            
+            <h2 class="info-h2">Info:</h2>
+            <ul class="info-list"></ul>
+            <h4>Data: </h4>
+            <ul class="data-list">
+            
+            </ul>
+            <div id="test-div">
+                <div class="test-block block1">Block 1</div>
+                <div class="test-block block2"></div>
+                <div class="test-block block3"></div>
+            </div>
+        </div>
+
+        <script src="./js/openapi.js"></script>
+    </body>
+</html>
