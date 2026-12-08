@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    border: 2px solid rgba(46, 40, 32, 0.733);
+    background-color: rgb(255, 233, 186);
+    margin-bottom: 10px;
+}
+
+
+
+
+
+
+
+
+h1 {
+    text-align: center;
+    color: rgb(0, 153, 255);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+#Instructions p {
+    margin-bottom: 10px;
+}
+
+
+
+#Instructions div {
+    padding: 10px;
+    border: 2px rgba(241, 6, 6, 0.712) solid;
+    border-radius: 8px;
+    margin-left: 4px;
+}
+
+h3 {
+    text-align: center;
+}
+
+.forecast_indicator_div,
+.fdata-div {
+    box-sizing: border-box;
+    border: 2px solid rgb(93, 211, 109);
+    margin: 20px auto;
+    width: 200px;
+    text-align: center;
+    padding: 5px;
+    background-color: aquamarine;
+}
+
+.historical_indicator_div {
+    box-sizing: border-box;
+    border: 2px solid rgb(95, 97, 112);
+    margin: 20px auto;
+    width: 200px;
+    text-align: center;
+    padding: 5px;
+    background-color: blanchedalmond;
+}
+
+
+
+.lat_long_form {
+    margin-left: 4px;
+}
+
+
+.radiobutton-div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 20px;
+    border: 2px solid red;
+    box-sizing: border-box;
+    width: 400px;
+}
+
+
+.historical-div {
+    margin-left: 20px;
+    color: rgb(107, 78, 39);
+    font-weight: 800;
+    display: inline-block;
+}
+
+.hdata-div {
+    box-sizing: border-box;
+    width: 600px;
+    background-color: blanchedalmond;
+    margin-top: 10px;
+    margin-left: 20px;
+    border: 2px solid rgb(95, 97, 112);
+}
+
+.hdata-div li {
+    list-style: none;
+}
+
+
+
+.fieldset-p {
+    color: red;
+}
+
+
+
+
+
+.fdata-div {
+    box-sizing: border-box;
+    width: 600px;
+    margin-top: 10px;
+    margin-left: 20px;
+    text-align: left;
+}
+
+.fdata-div li {
+    list-style: none;
+}
+
+
+
+#test-div {
+    border: 2px solid rgb(29, 167, 40);
+    box-sizing: border-box;
+    width: 1200px;
+    height: 400px;
+    display: flex;
+}
+
+.test-block {
+    display: inline-block;
+    box-sizing: border-box;
+    width: 200px;
+    height: 200px;
+    border: 2px solid blue;
+    margin: 0;
+}
+
+.test-block.block1 {
+    border-color: brown;
+    display: none;
+}
+
