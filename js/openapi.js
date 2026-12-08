@@ -41,24 +41,6 @@ forecast_nav_link.addEventListener('click', (e) => {
 
 
 
-/*
-// historical button display event listener
-historical_button.addEventListener('click', (e) => {
-    historical_radio.checked = true;
-    historical_div.style.border = "2px solid green";
-    forecast_div.style.border = "";
-    entire_historical_div.style.display = "block";
-    
-})
-
-// forecast button display event listener
-forecast_button.addEventListener('click', (e) => {
-    forecast_radio.checked = true;
-    forecast_div.style.border = "2px solid green";
-    historical_div.style.border = "";
-    entire_historical_div.style.display = "none";
-})
-*/
 
 
 
