@@ -4,10 +4,17 @@
 }
 
 nav {
-    border: 2px solid rgb(255, 0, 0);
-    background-color: aqua;
+    border: 2px solid rgba(46, 40, 32, 0.733);
+    background-color: rgb(255, 233, 186);
     margin-bottom: 10px;
 }
+
+
+
+
+
+
+
 
 h1 {
     text-align: center;
@@ -16,17 +23,42 @@ h1 {
 
 }
 
+#Instructions p {
+    margin-bottom: 10px;
+}
 
 
 
 #Instructions div {
-    border: 2px red solid;
+    padding: 10px;
+    border: 2px rgba(241, 6, 6, 0.712) solid;
     border-radius: 8px;
     margin-left: 4px;
 }
 
 h3 {
     text-align: center;
+}
+
+.forecast_indicator_div,
+.fdata-div {
+    box-sizing: border-box;
+    border: 2px solid rgb(93, 211, 109);
+    margin: 20px auto;
+    width: 200px;
+    text-align: center;
+    padding: 5px;
+    background-color: aquamarine;
+}
+
+.historical_indicator_div {
+    box-sizing: border-box;
+    border: 2px solid rgb(95, 97, 112);
+    margin: 20px auto;
+    width: 200px;
+    text-align: center;
+    padding: 5px;
+    background-color: blanchedalmond;
 }
 
 
@@ -53,13 +85,46 @@ h3 {
     display: inline-block;
 }
 
+.hdata-div {
+    box-sizing: border-box;
+    width: 600px;
+    background-color: blanchedalmond;
+    margin-top: 10px;
+    margin-left: 20px;
+    border: 2px solid rgb(95, 97, 112);
+}
+
+.hdata-div li {
+    list-style: none;
+}
 
 
+
+.fieldset-p {
+    color: red;
+}
+
+
+/* 
 .forecast-div {
     margin-left: 20px;
     color: rgb(19, 148, 30);
     font-weight: 800;
     display: inline-block;
+}
+*/
+
+
+.fdata-div {
+    box-sizing: border-box;
+    width: 600px;
+    margin-top: 10px;
+    margin-left: 20px;
+    text-align: left;
+}
+
+.fdata-div li {
+    list-style: none;
 }
 
 
