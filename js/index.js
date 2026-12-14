@@ -23,7 +23,7 @@ for (let i = 0; i < skills.length; i++) {
     skillsList.appendChild(skill);
 }
 
-
+// Message form, adding messages to list, and remove button functionality
 const messageForm = document.querySelector('[name="leave_message"]');
 messageForm.addEventListener('submit', (e) => {
     e.preventDefault();
@@ -54,7 +54,7 @@ messageForm.addEventListener('submit', (e) => {
 })
 
 
-// Fetch API to fetch repository data from my github
+// Fetch API to fetch repository data from my github for projects section
 
 fetch('https://api.github.com/users/rhyfe/repos')
     .then(response => {

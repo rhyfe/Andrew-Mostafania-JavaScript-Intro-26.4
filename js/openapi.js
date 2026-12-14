@@ -174,6 +174,16 @@ btn.addEventListener('click', (e) => {
                     // then we just return and cancel the button click
     }
 
+    const current_date = new Date().toISOString().slice(0, 10);
+    console.log("DATE: ", current_date);
+
+    // check if the end date is in the future compared to today.
+    if (endDate > current_date) {
+        herror_p.textContent = `Error: Please make sure the end date is either 
+                                today or some time in the past.`;
+        return;
+    }
+
 
     // create parameters object from lat/long values and start/end date values
     const parameters = {
